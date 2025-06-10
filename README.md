@@ -8,7 +8,7 @@
 ##
 
 <div align="center" >
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,git,github,mysql,bootstrap,typescript,angular,cs" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,git,github,mysql,bootstrap" />
 </div>
 
 ##
