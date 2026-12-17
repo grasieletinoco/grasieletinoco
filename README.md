@@ -1,17 +1,19 @@
-<div>
-<h1>💜 Olá, meu nome é Grasiele!</h1>
-<h2>Bem-vindo(a) ao meu perfil! :octocat:</h2>
-</div>
+# 💜 Olá, meu nome é Grasiele!</h1>
 
-## Sobre mim:
-- 📚 Técnico em Informática para Internet – IFNMG (em andamento)<br>
-- 🎓 Bacharelado em Sistemas de Informação – UNIUBE (em andamento)
+## 👩‍💻 Sobre mim
+- ✔️ Técnico em Informática para Internet – IFNMG
+- 🎓 Sistemas de Informação – UNIUBE (em andamento)
+
+##
+
+<div>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=grasieletinoco&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="200em">
 </div>
 
 ##
 
 <div>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,git,github,mysql,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,git,github,mysql,bootstrap" height="40" />
 </div>
 
 ##
@@ -24,6 +26,6 @@
 
 <div>
     <a href="https://git.io/typing-svg">
-        <img alt="thanks for your visit" src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=24&pause=1000&color=7E3ACECE&center=true&vCenter=true&width=435&lines=Thanks+for+your+visit!" >
+        <img alt="thanks for your visit" src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=24&pause=1000&color=7E3ACECE&center=false&vCenter=false&width=435&lines=Thanks+for+your+visit!" >
     </a>
 </div>
